@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { MapPin, Phone, Mail, ArrowUp, Heart, ShieldCheck, ExternalLink } from 'lucide-react';
-import { ORG_DETAILS, CORE_PROGRAMS } from '../data/content';
+import { ORG_DETAILS, CORE_PROGRAMS, ESSENTIAL_DOCUMENTS } from '../data/content';
 
 export default function Footer() {
   const scrollToTop = () => {
@@ -47,6 +47,17 @@ export default function Footer() {
             <div className="inline-flex items-center gap-2 bg-forest/60 px-3 py-1.5 rounded-lg border border-forest-light/40 text-xs text-gold-light">
               <ShieldCheck className="w-4 h-4 text-gold" />
               <span>{ORG_DETAILS.trustIndicator}</span>
+            </div>
+
+            <div className="flex flex-wrap gap-1.5 pt-1">
+              {ESSENTIAL_DOCUMENTS.map((doc) => (
+                <span
+                  key={doc.id}
+                  className="text-[10px] font-semibold bg-forest-dark/80 text-ivory/90 px-2 py-0.5 rounded border border-gold/25"
+                >
+                  {doc.titleHi}
+                </span>
+              ))}
             </div>
 
             <div className="pt-2 text-xs text-ivory/60">

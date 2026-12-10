@@ -329,7 +329,7 @@ export default function ImpactPage() {
                 Verified Recognition by Government & Apex Bodies
               </h2>
               <p className="text-charcoal-light text-sm sm:text-base leading-relaxed">
-                The grassroots interventions of Unnayan Jan Vikas Samiti and Secretary Dr. Premsheela Baghel are backed by state awards, union ministerial felicitations, and apex development banks like NABARD.
+                The grassroots interventions of Unnayan Jan Vikas Samiti and Secretary {ORG_DETAILS.secretary} are backed by state awards, union ministerial felicitations, and apex development banks like NABARD.
               </p>
             </div>
             <Link

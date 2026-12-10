@@ -50,6 +50,15 @@ export interface AwardItem {
   featured?: boolean;
 }
 
+export interface LegalDocumentItem {
+  id: string;
+  titleHi: string;
+  titleEn: string;
+  subtitle: string;
+  badge: string;
+  detail: string;
+}
+
 export const ORG_DETAILS = {
   name: "UNNAYAN JAN VIKAS SAMITI",
   shortName: "Unnayan Samiti",
@@ -63,7 +72,8 @@ export const ORG_DETAILS = {
   workingOfficeLine1: "Ward No. 23 Panjabi Para",
   workingOfficeLine2: "Mahasamund (C.G.) 493445",
   pincode: "493445",
-  secretary: "Dr. Premsheela Baghel",
+  secretary: "डॉ प्रेमशीला बघेल",
+  secretaryEn: "Dr. Premsheela Baghel",
   secretaryTitle: "Secretary — Unnayan Jan Vikas Samiti",
   secretaryQualifications: "M.A. Sociology | Master of Social Work (MSW) | 30 Years Experience",
   contactNumbersText: "9826306475, 8349921973",
@@ -197,7 +207,7 @@ export const CORE_PROGRAMS: Program[] = [
     awardCaption: "मान. खाद्य एवं जिला प्रभारी मंत्री द्वारा ग्रामीण पोषण व स्वास्थ्य कल्याण सम्मान",
     gallery: [
       { url: "/images/awards/award_08_republic_day_food_minister.jpg", caption: "खाद्य एवं जिला प्रभारी मंत्री छ.ग. शासन द्वारा सम्मान" },
-      { url: "/images/awards/award_14_chief_municipal_officer.jpg", caption: "मुख्य नगर पालिका अधिकारी द्वारा स्वच्छता एवं जनस्वास्थ्य सम्मान पत्र" },
+      { url: "/images/awards/award_14_chief_municipal_officer.jpg", caption: "श्री पोषण कुमार साहू जी (जिला जनसंपर्क अधिकारी, महासमुंद) द्वारा स्वच्छता एवं जनस्वास्थ्य सम्मान पत्र" },
       { url: "/images/awards/award_16_nagar_palika_president.jpg", caption: "नगर पालिका अध्यक्ष द्वारा जनस्वास्थ्य व स्वच्छता सेवा सम्मान" }
     ],
     shortDesc: "Highlight preventive healthcare awareness, hygiene, sanitation, clean village pledges and community wellbeing.",
@@ -655,13 +665,13 @@ export const AWARDS_LIST: AwardItem[] = [
     badge: "नगर पालिका सम्मान"
   },
   {
-    id: "chief-municipal-officer",
+    id: "district-public-relations-officer",
     image: "/images/awards/award_14_chief_municipal_officer.jpg",
-    titleHi: "मुख्य नगर पालिका अधिकारी द्वारा सम्मान पत्र",
-    titleEn: "Civic Appreciation Certificate by Chief Municipal Officer (CMO), Mahasamund",
-    presentedBy: "कार्यालय मुख्य नगर पालिका अधिकारी महासमुंद",
+    titleHi: "श्री पोषण कुमार साहू जी (जिला जनसंपर्क अधिकारी) द्वारा सम्मान पत्र",
+    titleEn: "Official Appreciation Certificate by Shri Poshan Kumar Sahu, District Public Relations Officer (DPRO), Mahasamund",
+    presentedBy: "श्री पोषण कुमार साहू जी — जिला जनसंपर्क अधिकारी, महासमुंद (छ.ग.)",
     category: "Media & Civic",
-    badge: "मुख्य नगर पालिका अधिकारी सम्मान"
+    badge: "जिला जनसंपर्क अधिकारी सम्मान"
   },
   {
     id: "nagar-palika-president",
@@ -671,5 +681,56 @@ export const AWARDS_LIST: AwardItem[] = [
     presentedBy: "नगर पालिका अध्यक्ष, महासमुंद",
     category: "Media & Civic",
     badge: "नगर पालिका परिषद सम्मान पत्र"
+  }
+];
+
+export const ESSENTIAL_DOCUMENTS: LegalDocumentItem[] = [
+  {
+    id: "society-registration",
+    titleHi: "सोसायटी पंजीयन",
+    titleEn: "Society Registration",
+    subtitle: "Reg. No. 6537",
+    badge: "पंजीकृत संस्था",
+    detail: "पंजीकृत गैर-सरकारी एवं सामाजिक विकास संस्था (सोसायटी पंजीयन क्रमांक 6537)।"
+  },
+  {
+    id: "12a-registration",
+    titleHi: "12A पंजीयन",
+    titleEn: "12A Registration",
+    subtitle: "Income Tax Act, Section 12A",
+    badge: "कर-मुक्त पात्रता",
+    detail: "आयकर अधिनियम की धारा 12A के अंतर्गत पंजीकृत सामाजिक एवं कल्याणकारी संस्था।"
+  },
+  {
+    id: "80g-certification",
+    titleHi: "80G प्रमाणन",
+    titleEn: "80G Certification",
+    subtitle: "Income Tax Act, Section 80G",
+    badge: "दानकर्ता कर छूट",
+    detail: "धारा 80G के अंतर्गत प्रमाणित, जिससे सहयोगी दानकर्ताओं एवं संस्थाओं को कर छूट का लाभ प्राप्त होता है।"
+  },
+  {
+    id: "ngo-darpan",
+    titleHi: "NGO दर्पण",
+    titleEn: "NGO Darpan Portal",
+    subtitle: "Govt. of India Portal",
+    badge: "राष्ट्रीय पोर्टल",
+    detail: "भारत सरकार के आधिकारिक NGO दर्पण पोर्टल पर पंजीकृत एवं सत्यापित संस्था।"
+  },
+  {
+    id: "niti-aayog",
+    titleHi: "नीति आयोग",
+    titleEn: "NITI Aayog Registered",
+    subtitle: "NITI Aayog Compliance",
+    badge: "शासकीय मान्यता",
+    detail: "नीति आयोग (NITI Aayog) के अंतर्गत सूचीबद्ध एवं जन-कल्याणकारी योजनाओं हेतु पात्र संस्था।"
+  },
+  {
+    id: "csr-registration",
+    titleHi: "CSR पंजीयन",
+    titleEn: "CSR Eligibility (MCA CSR)",
+    subtitle: "Corporate Social Responsibility",
+    badge: "CSR सहभागिता",
+    detail: "कॉर्पोरेट सामाजिक उत्तरदायित्व (CSR) परियोजनाओं एवं संस्थागत अनुदान सहभागिता हेतु पंजीकृत।"
   }
 ];

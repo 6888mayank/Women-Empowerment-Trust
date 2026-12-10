@@ -28,7 +28,7 @@ import {
   Medal,
   Camera
 } from 'lucide-react';
-import { ORG_DETAILS, CORE_PROGRAMS, CHALLENGES_LIST, APPROACH_PRINCIPLES, AWARDS_LIST, Program } from '../data/content';
+import { ORG_DETAILS, CORE_PROGRAMS, CHALLENGES_LIST, APPROACH_PRINCIPLES, AWARDS_LIST, ESSENTIAL_DOCUMENTS, Program } from '../data/content';
 import SEOHead from '../components/SEOHead';
 import ProgramIllustration from '../components/ProgramIllustration';
 
@@ -380,7 +380,7 @@ export default function HomePage() {
               <div className="lg:col-span-5 relative bg-forest-deep h-80 sm:h-96 lg:h-full flex items-center justify-center overflow-hidden">
                 <img
                   src="/images/premsheela_baghel.png"
-                  alt="Dr. Premsheela Baghel, Secretary of Unnayan Jan Vikas Samiti"
+                  alt="डॉ प्रेमशीला बघेल (Dr. Premsheela Baghel), Secretary of Unnayan Jan Vikas Samiti"
                   className="w-full h-full object-cover object-top filter brightness-95"
                   onError={(e) => {
                     // Fallback to stylized leader layout if image fails
@@ -428,7 +428,7 @@ export default function HomePage() {
                 </div>
 
                 <p className="text-charcoal-light text-sm sm:text-base leading-relaxed">
-                  Dr. Premsheela Baghel brings three decades of dedicated grassroots experience in social welfare, women’s empowerment, rural livelihoods, education, social justice, and community welfare in Chhattisgarh. Honored with the prestigious State Decoration Award by the Hon. Vice President / Governor, she anchors the organization’s commitment to participatory transformation.
+                  {ORG_DETAILS.secretary} brings three decades of dedicated grassroots experience in social welfare, women’s empowerment, rural livelihoods, education, social justice, and community welfare in Chhattisgarh. Honored with the prestigious State Decoration Award by the Hon. Vice President, she anchors the organization’s commitment to participatory transformation.
                 </p>
 
                 <div className="pt-2 flex flex-wrap items-center gap-4">
@@ -535,6 +535,24 @@ export default function HomePage() {
               <span>Discuss a Partnership</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
+          </div>
+
+          {/* Essential Registrations Strip */}
+          <div className="pt-4">
+            <p className="text-xs font-semibold text-forest uppercase tracking-wider mb-3">
+              आवश्यक संस्थागत दस्तावेज एवं पंजीयन (Statutory Registrations)
+            </p>
+            <div className="flex flex-wrap items-center justify-center gap-2">
+              {ESSENTIAL_DOCUMENTS.map((doc) => (
+                <span
+                  key={doc.id}
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold bg-white text-forest-deep px-3 py-1.5 rounded-full border border-ivory-border shadow-subtle"
+                >
+                  <ShieldCheck className="w-3.5 h-3.5 text-gold-dark" />
+                  <span>{doc.titleHi}</span>
+                </span>
+              ))}
+            </div>
           </div>
         </div>
       </section>

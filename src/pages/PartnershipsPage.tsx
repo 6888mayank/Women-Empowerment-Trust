@@ -20,6 +20,7 @@ import {
 } from 'lucide-react';
 import FundChart from '../components/FundChart';
 import SEOHead from '../components/SEOHead';
+import EssentialDocuments from '../components/EssentialDocuments';
 import { ORG_DETAILS } from '../data/content';
 
 interface FormState {
@@ -213,6 +214,11 @@ export default function PartnershipsPage() {
             <FundChart />
           </div>
 
+          {/* 2B. STATUTORY COMPLIANCE & ESSENTIAL DOCUMENTS */}
+          <div className="mb-20 p-6 sm:p-10 rounded-3xl bg-sage/30 border border-ivory-border">
+            <EssentialDocuments compact />
+          </div>
+
           {/* 3. PARTNERSHIP OPPORTUNITIES */}
           <div className="space-y-10">
             <div className="max-w-3xl space-y-3">
@@ -275,7 +281,7 @@ export default function PartnershipsPage() {
                 Submit a Partnership Inquiry
               </h2>
               <p className="text-charcoal-light text-xs sm:text-sm max-w-2xl">
-                Please provide details regarding your CSR mandate, thematic focus, or grant proposal. Dr. Premsheela Baghel and our team will respond within 48 hours.
+                Please provide details regarding your CSR mandate, thematic focus, or grant proposal. {ORG_DETAILS.secretary} and our team will respond within 48 hours.
               </p>
             </div>
 

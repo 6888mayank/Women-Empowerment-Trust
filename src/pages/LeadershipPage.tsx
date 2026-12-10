@@ -54,8 +54,8 @@ export default function LeadershipPage() {
   return (
     <>
       <SEOHead
-        title="Leadership | Dr. Premsheela Baghel, Secretary"
-        description="Meet Dr. Premsheela Baghel, Secretary of Unnayan Jan Vikas Samiti. Honored with Chhattisgarh State Decoration (Veerangana Rani Avanti Bai Lodhi Smriti Puraskar) with 30 years of social development leadership."
+        title="Leadership | डॉ प्रेमशीला बघेल (Dr. Premsheela Baghel), Secretary"
+        description="Meet डॉ प्रेमशीला बघेल (Dr. Premsheela Baghel), Secretary of Unnayan Jan Vikas Samiti. Honored with Chhattisgarh State Decoration (Veerangana Rani Avanti Bai Lodhi Smriti Puraskar) with 30 years of social development leadership."
       />
 
       {/* Hero Banner */}
@@ -77,7 +77,7 @@ export default function LeadershipPage() {
             Meet Our Leadership
           </h1>
           <p className="text-ivory/85 text-base sm:text-lg max-w-2xl leading-relaxed">
-            Led by <strong>Dr. Premsheela Baghel</strong>, recipient of the prestigious Chhattisgarh State Decoration Award, with three decades of grassroots community service, academic rigor in Social Work, and deep rural integration.
+            Led by <strong>{ORG_DETAILS.secretary}</strong>, recipient of the prestigious Chhattisgarh State Decoration Award, with three decades of grassroots community service, academic rigor in Social Work, and deep rural integration.
           </p>
         </div>
       </section>
@@ -97,7 +97,7 @@ export default function LeadershipPage() {
                   <div className="relative mx-auto max-w-[320px] rounded-2xl overflow-hidden shadow-2xl border-4 border-forest-light bg-forest group">
                     <img
                       src="/images/premsheela_baghel.png"
-                      alt="Dr. Premsheela Baghel, Secretary of Unnayan Jan Vikas Samiti"
+                      alt="डॉ प्रेमशीला बघेल (Dr. Premsheela Baghel), Secretary of Unnayan Jan Vikas Samiti"
                       className="w-full h-auto object-cover object-top"
                     />
                     <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-forest-dark/95 via-forest-dark/60 to-transparent p-4 text-center">
@@ -203,7 +203,7 @@ export default function LeadershipPage() {
                   {/* Primary Narrative Text */}
                   <div className="space-y-4 text-charcoal-light text-sm sm:text-base leading-relaxed">
                     <p>
-                      <strong className="text-forest-deep">Dr. Premsheela Baghel</strong> is an experienced social development professional and the <strong className="text-forest-deep">Secretary of Unnayan Jan Vikas Samiti</strong>, based in Mahasamund, Chhattisgarh. With <strong className="text-forest-deep">30 years of extensive experience</strong> in social welfare and community development, she has been actively associated with grassroots initiatives focused on women’s empowerment, rural livelihoods, education, social justice, and community welfare.
+                      <strong className="text-forest-deep">{ORG_DETAILS.secretary}</strong> is an experienced social development professional and the <strong className="text-forest-deep">Secretary of Unnayan Jan Vikas Samiti</strong>, based in Mahasamund, Chhattisgarh. With <strong className="text-forest-deep">30 years of extensive experience</strong> in social welfare and community development, she has been actively associated with grassroots initiatives focused on women’s empowerment, rural livelihoods, education, social justice, and community welfare.
                     </p>
 
                     <p>
@@ -293,7 +293,7 @@ export default function LeadershipPage() {
               राज्य अलंकरण, शासकीय सम्मान एवं सम्मान पत्र
             </h2>
             <p className="text-charcoal-light text-sm sm:text-base leading-relaxed">
-              Dr. Premsheela Baghel and Unnayan Jan Vikas Samiti’s three decades of transformative grassroots dedication have been honored by Union Ministers, State Ministers, NABARD, District Administrations, and National Institutes.
+              {ORG_DETAILS.secretary} and Unnayan Jan Vikas Samiti’s three decades of transformative grassroots dedication have been honored by Union Ministers, State Ministers, NABARD, District Administrations, and National Institutes.
             </p>
           </div>
 

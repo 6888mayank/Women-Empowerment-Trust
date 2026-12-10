@@ -20,6 +20,7 @@ import {
 import { ORG_DETAILS, CORE_VALUES, COMMUNITIES_SERVED } from '../data/content';
 import SEOHead from '../components/SEOHead';
 import CommunityIllustration from '../components/CommunityIllustration';
+import EssentialDocuments from '../components/EssentialDocuments';
 
 export default function AboutPage() {
   const getValueIcon = (name: string) => {
@@ -123,11 +124,18 @@ export default function AboutPage() {
               </div>
               <div className="p-4 rounded-xl bg-sage/50 border border-forest/15 text-xs text-forest-deep">
                 <span className="font-bold">Grassroots Leadership: </span>
-                Led by Secretary <strong>Dr. Premsheela Baghel</strong>, recipient of the Chhattisgarh State Decoration Award (वीरांगना रानी अवंती बाई लोधी स्मृति पुरस्कार), with three decades of participatory rural transformation in Mahasamund.
+                Led by Secretary <strong>{ORG_DETAILS.secretary}</strong>, recipient of the Chhattisgarh State Decoration Award (वीरांगना रानी अवंती बाई लोधी स्मृति पुरस्कार), with three decades of participatory rural transformation in Mahasamund.
               </div>
             </div>
 
           </div>
+        </div>
+      </section>
+
+      {/* 1B. ESSENTIAL DOCUMENTS & LEGAL REGISTRATIONS */}
+      <section className="py-16 bg-ivory border-t border-ivory-border">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <EssentialDocuments />
         </div>
       </section>
 
